@@ -1,0 +1,8 @@
+proxy.json
+bridge.log
+killswitch.json
+guard-settings.json
+bin/
+*.bak
+*.tmp
+.DS_Store

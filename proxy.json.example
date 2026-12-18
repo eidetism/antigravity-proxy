@@ -1,0 +1,7 @@
+{
+  "socksHost": "YOUR_PROXY_HOST",
+  "socksPort": 1080,
+  "username": "",
+  "password": "",
+  "localPort": 17891
+}
